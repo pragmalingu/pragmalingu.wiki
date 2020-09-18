@@ -5,4 +5,4 @@
 Example:
 For our first experiment we were evaluating different stemming algorithms in Elasticsearch. There is a detailed public notebook in Colab that accompanies this article and enables the reader to reproduce the described steps. There is an additional comparison article on the websites that focuses on the results and discusses the implications.
 
-Compared to a normal paper or thesis the experiments sections corresponds to the sections **Introduction**, **Material and Methods**, **Results** whereas the comparison articles should represent **Abstract**, (Results again), **Conclusion**, **Discussion**.
+Compared to a normal paper or thesis the experiments sections corresponds to the sections **Introduction**, **Material and Methods**, **Results** whereas the comparison articles should represent **Abstract/Introduction)**, (Results again), **Conclusion**, **Discussion**.
